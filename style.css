@@ -1,0 +1,44 @@
+body{
+  font-family: sans-serif;
+ background-color: black;
+}
+
+.morgan1{
+    text-align: center;
+}
+header{
+    background: url("https://static.wikia.nocookie.net/anime-characters-fight/images/5/5a/Maxresdefa%D0%BC%D0%BCult.jpg/revision/latest?cb=20220103074751&path-prefix=ru") no-repeat center/cover;
+    color:white ;
+    background-color:  ;
+}
+.story{
+    background: url("https://rdr2.neocities.org/t1.jpg") no-repeat center/cover;
+    color: white;
+}
+h2{
+    color: white;
+    
+}
+p{
+    color: white;
+}
+
+main{
+     background: url('https://media-blog.exitlag.com/red_dead_redemption_2_arthur_morgan_f6953bbda4.webp') center/cover no-repeat;
+     color: white;
+     
+     
+}
+    
+a{
+    border-radius: 5px;
+    color: white ;
+    text-decoration: none;
+    background-color:#B51010 ;
+    margin: 20px;
+    padding: 20px;
+}
+.more{
+    margin: 30px;
+    padding: 10px;
+}
